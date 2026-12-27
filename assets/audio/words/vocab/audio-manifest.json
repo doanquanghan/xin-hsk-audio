@@ -1,0 +1,46 @@
+{
+  "version": "mp3-24k-v1",
+  "format": "mp3",
+  "bitrate": "24k",
+  "sampleRate": 24000,
+  "channels": 1,
+  "silenceTrimmed": true,
+  "voices": {
+    "zh": "zh-CN-XiaoxiaoNeural",
+    "zhRate": "-10%",
+    "en": "en-US-AriaNeural",
+    "enRate": "-5%"
+  },
+  "expectedUnique": {
+    "zh": 11962,
+    "en": 8218,
+    "total": 20180
+  },
+  "phaseA": {
+    "recompressed": 0,
+    "cached": 5653,
+    "failed": 0
+  },
+  "phaseB": {
+    "created_edge": 14500,
+    "created_google": 27,
+    "cached": 0,
+    "failed": 0
+  },
+  "attach": {
+    "attachedZhRefs": 27994,
+    "attachedEnRefs": 11344,
+    "missingZhRefs": 0,
+    "missingEnRefs": 0
+  },
+  "storage": {
+    "zhFiles": 11962,
+    "zhSizeMB": 24.86,
+    "enFiles": 8218,
+    "enSizeMB": 23.01,
+    "totalFiles": 20180,
+    "totalSizeMB": 47.87,
+    "avgKBPerFile": 2.43
+  },
+  "elapsedSeconds": 3962.0
+}
