@@ -13,17 +13,17 @@
   },
   "expectedUnique": {
     "zh": 11962,
-    "en": 8218,
-    "total": 20180
+    "en": 8102,
+    "total": 20064
   },
   "phaseA": {
     "recompressed": 0,
-    "cached": 5653,
+    "cached": 11962,
     "failed": 0
   },
   "phaseB": {
-    "created_edge": 14500,
-    "created_google": 27,
+    "created_edge": 152,
+    "created_google": 0,
     "cached": 0,
     "failed": 0
   },
@@ -36,11 +36,11 @@
   "storage": {
     "zhFiles": 11962,
     "zhSizeMB": 24.86,
-    "enFiles": 8218,
-    "enSizeMB": 23.01,
-    "totalFiles": 20180,
-    "totalSizeMB": 47.87,
+    "enFiles": 8370,
+    "enSizeMB": 23.42,
+    "totalFiles": 20332,
+    "totalSizeMB": 48.28,
     "avgKBPerFile": 2.43
   },
-  "elapsedSeconds": 3962.0
+  "elapsedSeconds": 107.4
 }
